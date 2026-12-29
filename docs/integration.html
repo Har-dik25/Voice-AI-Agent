@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Shramii · Integration design</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}body{margin:0;background:#eff3ef;color:#152e28;font:14px/1.45 "Segoe UI",Arial,sans-serif}
+main{width:210mm;min-height:297mm;background:white;margin:auto;padding:13mm 14mm}
+header,footer,.path{display:flex;align-items:center;justify-content:space-between}
+header,footer{color:#246251;font-size:11px;font-weight:bold;letter-spacing:1px;text-transform:uppercase}
+h1{font-size:32px;letter-spacing:-1px;margin:20px 0 5px}
+p{margin:0 0 10px}h2{font-size:17px;margin:22px 0 10px;color:#176451}h3{font-size:14px;margin:0 0 4px}
+.path{background:#eef5ef;border-radius:10px;padding:17px 14px;margin:18px 0;font-size:12px;text-align:center;gap:10px}.path b{font-size:13px;display:block}i{font-style:normal;color:#157261;font-size:19px}
+table{border-collapse:collapse;width:100%;font-size:13px}td{padding:8px 5px;border-bottom:1px solid #d9e5dc;vertical-align:top}td:first-child{width:39%;font-family:Consolas,monospace;color:#27493f;font-size:12.5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;font-size:13px}
+aside{padding:12px;background:#f6f7f4;border-left:3px solid #146656;font-size:13px;margin-top:12px}
+footer{border-top:1px solid #d9e5dc;margin-top:22px;padding-top:12px}
+@media print{body{background:white}main{min-height:0}*{print-color-adjust:exact}}
+</style></head><body><main>
+<header><span>Shramii &nbsp; / &nbsp; Repair dispatch</span><span>Integration design &nbsp; · &nbsp; 01</span></header>
+<h1>Connecting to a booking platform</h1>
+<p>The platform owns customer permissions, visit IDs and booking revisions. The agent proposes tomorrow’s schedule in India Standard Time. Only committed changes go back.</p>
+<div class="path"><div><b>Booking platform</b>Visits + waitlist</div><i>→</i><div><b>Batch coordinator</b>Permission check</div><i>→</i><div><b>Call webhook</b>Keys, text, silence</div><i>→</i><div><b>LangGraph</b>Details + FAQ</div><i>→</i><div><b>Decision</b>Commit or hold</div></div>
+<h2>01 &nbsp; Event and API contracts</h2>
+<table>
+<tr><td>GET /visits?date=YYYY-MM-DD</td><td>Import customers, permissions, assigned technicians, windows, revision and waiting list. Recheck permission before each contact.</td></tr>
+<tr><td>POST /webhooks/calls</td><td>Verify the signature and age. Record event ID, call ID, visit ID, sequence, time and input before acknowledging. Return the saved result for duplicates. Quarantine stale sequences.</td></tr>
+<tr><td>POST /reviews/{id}/resolve</td><td>Record the reviewer, disposition and reason. Recheck availability and contact permission before resuming. A suppressed customer cannot receive another call.</td></tr>
+<tr><td>PATCH /visits/{id}</td><td>Send expected revision, status, technician, window, reason and event ID. On conflict reload and re-evaluate. Never overwrite a newer booking.</td></tr>
+</table>
+<h2>02 &nbsp; Storage and delivery</h2>
+<div class="grid"><div><h3>PostgreSQL · booking authority</h3>
+<p>Customers, technicians, visits, waiting list, responses, reviews and schedule use foreign keys. One transaction reserves a move, releases the prior slot, issues the next offer and writes an outbox record.</p>
+</div><div><h3>MongoDB · call history</h3>
+<p>Each event ID identifies a transcript snapshot with run and visit IDs, extracted fields, retrieved sources and decision reasons. A worker upserts by event ID and marks delivery only after acknowledgement.</p>
+</div></div>
+<aside><b>Reservation rule</b> &nbsp; A unique date, technician and window plus a unique visit ID protect held, offered and confirmed positions. Only confirmed rows reach a technician. An expired offer goes to the next eligible customer by join time, then ID.</aside>
+<h2>03 &nbsp; Failure handling</h2>
+<div class="grid"><div><h3>Uncertain input</h3><p>Clarify once. Retry invalid model output once. Keep the raw reply and hold for review if unresolved. Prioritize opt-out and urgent flags together. A missing price source requires a human.</p></div>
+<div><h3>Unavailable services</h3><p>Withhold confirmation on SQL failure. Roll back collisions and offer another window. Retry MongoDB and platform delivery independently with backoff, then alert a dispatcher on persistent failure.</p></div></div>
+<footer><span>Proposed interfaces · simulator uses fictional bookings</span><span>1 / 1</span></footer>
+</main></body></html>

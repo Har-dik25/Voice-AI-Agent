@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shramii · Visit dispatch</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23146657'/%3E%3Cpath d='M7 16h3l3-8 5 16 3-8h4' fill='none' stroke='white' stroke-width='2.6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/style.css">
+<script defer src="/assets/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#146657"/><path d="M7 16h3l3-8 5 16 3-8h4" fill="none" stroke="#fafce9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>Shramii</div>
+<nav aria-label="Workspace"><button data-page="dispatch">Dispatch</button><button data-page="review">Review queue <span id="count"></span></button><button data-page="schedule">Schedule</button></nav>
+<div class="env"><i></i> Call simulator</div>
+</div></header>
+<main class="wrap">
+<div class="heading"><div><div id="date" class="eyebrow"></div><h1 id="title">Visit dispatch</h1></div>
+<div id="tools"></div></div>
+<div id="notice" role="status"></div>
+<div id="stats"></div>
+<div class="workspace">
+<section class="panel" id="roster"></section>
+<aside class="panel" id="inspector" aria-label="Selected visit"></aside>
+</div>
+<footer></footer>
+</main>
+<dialog id="reset"><h2>Reset the simulator?</h2><p>This starts a new batch and clears the current call screen. Audit records stay in SQL.</p>
+<label><input id="fresh" type="checkbox"> Also clear simulated opt-outs</label>
+<div class="actions"><button onclick="this.closest('dialog').close()">Keep current batch</button><button class="primary" id="startOver">Start new batch</button></div></dialog>
+</body></html>

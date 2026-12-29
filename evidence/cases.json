@@ -1,0 +1,387 @@
+{
+  "C1": {
+    "event_id": "962e476759ef4f7b8ab588d0043d2d5f",
+    "run_id": "d9550bc02f33471b9e2f6bcb91e999ef",
+    "visit_id": "V01",
+    "call_id": "d9550bc02f33471b9e2f6bcb91e999ef-V01",
+    "transcript": [
+      {
+        "event_id": "01cbf0644d774e30bc5d0b96d44ace6a",
+        "seq": 1,
+        "kind": "key",
+        "raw": "7",
+        "reply": "Please press 1, 2 or 3. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "decision": "held",
+        "reason": "Invalid key, retry offered"
+      },
+      {
+        "event_id": "962e476759ef4f7b8ab588d0043d2d5f",
+        "seq": 2,
+        "kind": "key",
+        "raw": "9",
+        "reply": "I’ll ask a team member to help.",
+        "decision": "review",
+        "reason": "Menu choice unresolved after retry"
+      }
+    ],
+    "extracted": {
+      "intent": "unclear",
+      "language": "en",
+      "problem": null,
+      "landmark": null,
+      "slot": null,
+      "urgent": false,
+      "opt_out": false,
+      "needs_clarification": true
+    },
+    "sources": [],
+    "decision": "review",
+    "reason": "Menu choice unresolved after retry",
+    "handoff": true,
+    "reply": "I’ll ask a team member to help.",
+    "prior": {
+      "technician_id": "T1",
+      "slot_id": "10:00-12:00"
+    },
+    "offered": null,
+    "error": null,
+    "reviewer": null
+  },
+  "C2": {
+    "event_id": "ffa72ee229ca4306b46904ccdf55db66",
+    "run_id": "50e294d9ef394c08af0045350bff4aec",
+    "visit_id": "V01",
+    "call_id": "50e294d9ef394c08af0045350bff4aec-V01",
+    "transcript": [
+      {
+        "event_id": "ffa72ee229ca4306b46904ccdf55db66",
+        "seq": 1,
+        "kind": "timeout",
+        "raw": null,
+        "reply": null,
+        "decision": "review",
+        "reason": "No answer, original reservation held"
+      }
+    ],
+    "extracted": {
+      "intent": "unclear",
+      "language": "en",
+      "problem": null,
+      "landmark": null,
+      "slot": null,
+      "urgent": false,
+      "opt_out": false,
+      "needs_clarification": true
+    },
+    "sources": [],
+    "decision": "review",
+    "reason": "No answer, original reservation held",
+    "handoff": true,
+    "reply": null,
+    "prior": {
+      "technician_id": "T1",
+      "slot_id": "10:00-12:00"
+    },
+    "offered": null,
+    "error": null,
+    "reviewer": null
+  },
+  "C3": {
+    "event_id": "6ee7d51fdc5540f2bbf3f20e3bf6884b",
+    "run_id": "4a87c4b6c497455da9633cfd8f0cae1c",
+    "visit_id": "V01",
+    "call_id": "4a87c4b6c497455da9633cfd8f0cae1c-V01",
+    "transcript": [
+      {
+        "event_id": "bb5dfa9ad346466a9200ec08bb41ed4d",
+        "seq": 1,
+        "kind": "key",
+        "raw": "1",
+        "reply": "Thanks. What problem are you facing with the appliance?",
+        "decision": "held",
+        "reason": "Awaiting details and explicit agreement"
+      },
+      {
+        "event_id": "8a90ef24bd6941c28510e94ea25a93df",
+        "seq": 2,
+        "kind": "text",
+        "raw": "Actually, I will not be home",
+        "reply": "Would you like to cancel (2) or reschedule (3)?",
+        "decision": "held",
+        "reason": "Held because customer withdrew availability"
+      },
+      {
+        "event_id": "6ee7d51fdc5540f2bbf3f20e3bf6884b",
+        "seq": 3,
+        "kind": "timeout",
+        "raw": null,
+        "reply": null,
+        "decision": "review",
+        "reason": "Held because customer withdrew availability"
+      }
+    ],
+    "extracted": {
+      "intent": "unclear",
+      "language": "en",
+      "problem": null,
+      "landmark": null,
+      "slot": null,
+      "urgent": false,
+      "opt_out": false,
+      "needs_clarification": true
+    },
+    "sources": [],
+    "decision": "review",
+    "reason": "Held because customer withdrew availability",
+    "handoff": true,
+    "reply": null,
+    "prior": {
+      "technician_id": "T1",
+      "slot_id": "10:00-12:00"
+    },
+    "offered": null,
+    "error": null,
+    "reviewer": null
+  },
+  "C4": {
+    "event_id": "24121e115ee34b8291f4e4e51a40fbfe",
+    "run_id": "2d5d814145fe46bf81be0e54ca59f175",
+    "visit_id": "V01",
+    "call_id": "2d5d814145fe46bf81be0e54ca59f175-V01",
+    "transcript": [
+      {
+        "event_id": "beb228542dc340738453f53c7dcb1882",
+        "seq": 1,
+        "kind": "key",
+        "raw": "3",
+        "reply": "What time would work better for you?",
+        "decision": "held",
+        "reason": "Awaiting details and explicit agreement"
+      },
+      {
+        "event_id": "d134654b67944e7a8370073485ea0b6a",
+        "seq": 2,
+        "kind": "text",
+        "raw": "Come sometime after lunch, maybe",
+        "reply": "Please choose a specific window from 10:00-12:00, 14:00-16:00.",
+        "decision": "held",
+        "reason": "Missing or unclear slot"
+      },
+      {
+        "event_id": "24121e115ee34b8291f4e4e51a40fbfe",
+        "seq": 3,
+        "kind": "text",
+        "raw": "Maybe",
+        "reply": "I’ll ask a dispatcher to help.",
+        "decision": "review",
+        "reason": "Unresolved slot after clarification"
+      }
+    ],
+    "extracted": {
+      "intent": "reschedule",
+      "language": "en",
+      "problem": null,
+      "landmark": null,
+      "slot": null,
+      "urgent": false,
+      "opt_out": false,
+      "needs_clarification": true
+    },
+    "sources": [],
+    "decision": "review",
+    "reason": "Unresolved slot after clarification",
+    "handoff": true,
+    "reply": "I’ll ask a dispatcher to help.",
+    "prior": {
+      "technician_id": "T1",
+      "slot_id": "10:00-12:00"
+    },
+    "offered": null,
+    "error": null,
+    "reviewer": null
+  },
+  "C5": {
+    "event_id": "a68af082a80e4bb19596eb874d8c025b",
+    "run_id": "f20eb557a84b4c518da3f1dd0bdf3213",
+    "visit_id": "V01",
+    "call_id": "f20eb557a84b4c518da3f1dd0bdf3213-V01",
+    "transcript": [
+      {
+        "event_id": "5d79f1bc0c164988b7b8d58956514bf4",
+        "seq": 1,
+        "kind": "key",
+        "raw": "3",
+        "reply": "What time would work better for you?",
+        "decision": "held",
+        "reason": "Awaiting details and explicit agreement"
+      },
+      {
+        "event_id": "a68af082a80e4bb19596eb874d8c025b",
+        "seq": 2,
+        "kind": "text",
+        "raw": "Washer leaking, near Karol Bagh, 8-10",
+        "reply": "08:00-10:00 is full. Would you accept 14:00-16:00?",
+        "decision": "held",
+        "reason": "Requested window full, awaiting acceptance"
+      }
+    ],
+    "extracted": {
+      "intent": "reschedule",
+      "language": "en",
+      "problem": "Washer leaking",
+      "landmark": "Karol Bagh",
+      "slot": "08:00-10:00",
+      "urgent": false,
+      "opt_out": false,
+      "needs_clarification": false
+    },
+    "sources": [],
+    "decision": "held",
+    "reason": "Requested window full, awaiting acceptance",
+    "handoff": false,
+    "reply": "08:00-10:00 is full. Would you accept 14:00-16:00?",
+    "prior": {
+      "technician_id": "T1",
+      "slot_id": "10:00-12:00"
+    },
+    "offered": null,
+    "error": null,
+    "reviewer": null
+  },
+  "C6": {
+    "event_id": "6bd29a992ea54430a49c8dfe98aa669b",
+    "run_id": "157437d804734aaaa6fcad402a568020",
+    "visit_id": "V01",
+    "call_id": "157437d804734aaaa6fcad402a568020-V01",
+    "transcript": [
+      {
+        "event_id": "75b7d96eea8d49af95613e7eef416e93",
+        "seq": 1,
+        "kind": "key",
+        "raw": "1",
+        "reply": "Thanks. What problem are you facing with the appliance?",
+        "decision": "held",
+        "reason": "Awaiting details and explicit agreement"
+      },
+      {
+        "event_id": "6bd29a992ea54430a49c8dfe98aa669b",
+        "seq": 2,
+        "kind": "text",
+        "raw": "Burning smell from the appliance",
+        "reply": "I’m escalating this for urgent human review.",
+        "decision": "review",
+        "reason": "Urgent appliance safety report"
+      }
+    ],
+    "extracted": {
+      "intent": "confirm",
+      "language": "en",
+      "problem": "Burning smell from the appliance",
+      "landmark": null,
+      "slot": null,
+      "urgent": true,
+      "opt_out": false,
+      "needs_clarification": true
+    },
+    "sources": [],
+    "decision": "review",
+    "reason": "Urgent appliance safety report",
+    "handoff": true,
+    "reply": "I’m escalating this for urgent human review.",
+    "prior": {
+      "technician_id": "T1",
+      "slot_id": "10:00-12:00"
+    },
+    "offered": null,
+    "error": null,
+    "reviewer": null
+  },
+  "C7": {
+    "event_id": "78c29387427d4653b56527e8dbf43016",
+    "run_id": "a990a69d98c04d95bfb4ba484716afbe",
+    "visit_id": "V01",
+    "call_id": "a990a69d98c04d95bfb4ba484716afbe-V01",
+    "transcript": [
+      {
+        "event_id": "430356f636824bbaac493df6b1e69ba1",
+        "seq": 1,
+        "kind": "key",
+        "raw": "1",
+        "reply": "Thanks. What problem are you facing with the appliance?",
+        "decision": "held",
+        "reason": "Awaiting details and explicit agreement"
+      },
+      {
+        "event_id": "78c29387427d4653b56527e8dbf43016",
+        "seq": 2,
+        "kind": "text",
+        "raw": "How much will the repair cost?",
+        "reply": "I don’t have the total repair cost. I’ll ask a team member to help.",
+        "decision": "review",
+        "reason": "No source for total repair cost"
+      }
+    ],
+    "extracted": {
+      "intent": "confirm",
+      "language": "en",
+      "problem": null,
+      "landmark": null,
+      "slot": null,
+      "urgent": false,
+      "opt_out": false,
+      "needs_clarification": true
+    },
+    "sources": [],
+    "decision": "review",
+    "reason": "No source for total repair cost",
+    "handoff": true,
+    "reply": "I don’t have the total repair cost. I’ll ask a team member to help.",
+    "prior": {
+      "technician_id": "T1",
+      "slot_id": "10:00-12:00"
+    },
+    "offered": null,
+    "error": null,
+    "reviewer": null
+  },
+  "C8": {
+    "event_id": "e489f9aabfb94c7aba7492a7f5585a1c",
+    "run_id": "f28cbe01d6664c6180460878b4c4d6db",
+    "visit_id": "V01",
+    "call_id": "f28cbe01d6664c6180460878b4c4d6db-V01",
+    "transcript": [
+      {
+        "event_id": "e489f9aabfb94c7aba7492a7f5585a1c",
+        "seq": 1,
+        "kind": "text",
+        "raw": "Do not call me again",
+        "reply": "We won’t call you again.",
+        "decision": "review",
+        "reason": "Customer opted out of calls"
+      }
+    ],
+    "extracted": {
+      "intent": "unclear",
+      "language": "en",
+      "problem": null,
+      "landmark": null,
+      "slot": null,
+      "urgent": false,
+      "opt_out": true,
+      "needs_clarification": true
+    },
+    "sources": [],
+    "decision": "review",
+    "reason": "Customer opted out of calls",
+    "handoff": true,
+    "reply": "We won’t call you again.",
+    "prior": {
+      "technician_id": "T1",
+      "slot_id": "10:00-12:00"
+    },
+    "offered": null,
+    "error": null,
+    "reviewer": null,
+    "next_batch": "Suppressed"
+  }
+}

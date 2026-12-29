@@ -1,0 +1,21 @@
+{
+  "technicians":{"T1":"Aman Gill","T2":"Kavya Rao","T3":"Kabir Sen"},
+  "visits":[
+    ["V01","Meera Das","Refrigerator","T1",1,["1","जाँच का शुल्क कितना है?","फ्रिज ठंडा नहीं कर रहा है। राजीव चौक के पास, सुबह 10 से 12 बजे।"]],
+    ["V02","Arjun Malik","Washer","T1",0,["7","1","Samsung washer shows 5C, near Karol Bagh, 8 to 10 am"]],
+    ["V03","Aditi Bose","Air conditioner","T3",0,["1","Actually, I will not be home",null]],
+    ["V04","Nikhil Sahni","Microwave","T2",1,["2"]],
+    ["V05","Riya Jain","Washer","T2",0,["3","Washer leaking, near Mandi House, 10 to 12","yes"]],
+    ["V06","Vikram Roy","Refrigerator","T3",1,["1","There is a burning smell from the fridge"]],
+    ["V07","Isha Verma","Air conditioner","T1",2,["1","How much will the repair cost?"]],
+    ["V08","Zoya Ali","Microwave","T2",2,["Do not call me again"]],
+    ["V09","Neel Dutt","Washer","T3",2,["1","What does Samsung washer error 4C mean?","Samsung washing machine shows 4C, near Green Park, 12 to 2 pm"]],
+    ["V10","Tara Mehta","Refrigerator","T1",3,["1","फ्रिज में पानी टपक रहा है, करोल बाग के पास, दोपहर 2 से 4 बजे।"]]
+  ],
+  "waiting":[
+    ["W01","Dia Nair","Microwave","09:00",[2,3],["1","Microwave not heating, near Nehru Place, 2 to 4 pm"]],
+    ["W02","Dev Kapoor","Air conditioner","09:05",[1,2],["1","AC is leaking, near Rajouri Garden, 10 to 12"]],
+    ["W03","Pari Sharma","Refrigerator","09:10",[0,1],["1","Fridge not cooling, near Patel Nagar, 8 to 10"]],
+    ["W04","Sahil Lal","Washer","09:20",[0,1,2,3],["2"]]
+  ]
+}

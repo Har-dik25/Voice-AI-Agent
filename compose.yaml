@@ -1,0 +1,33 @@
+name: shramii
+services:
+  postgres:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: shramii
+      POSTGRES_PASSWORD: shramii_demo
+      POSTGRES_DB: shramii
+    ports: ["${SHRAMII_BIND_IP:-127.0.0.1}:55432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U shramii -d shramii"]
+      start_period: 180s
+      start_interval: 10s
+      interval: 45s
+      timeout: 20s
+      retries: 5
+  mongo:
+    image: mongo:8.0
+    restart: unless-stopped
+    ports: ["${SHRAMII_BIND_IP:-127.0.0.1}:57017:27017"]
+    volumes: ["mongodata:/data/db"]
+    healthcheck:
+      test: ["CMD", "mongosh", "--norc", "--quiet", "--eval", "quit(db.adminCommand({ping:1}).ok === 1 ? 0 : 1)"]
+      start_period: 180s
+      start_interval: 15s
+      interval: 120s
+      timeout: 90s
+      retries: 4
+volumes:
+  pgdata:
+  mongodata:

@@ -1,0 +1,41 @@
+.venv/
+.cache/
+.runtime/
+.swarm/
+.ruflo/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.db*
+.pytest_cache/
+.ruff_cache/
+*.log
+*.zip
+node_modules/
+
+# Local project references and recordings
+/PRD.md
+/Shramii - AI-ML Interns Assignment.pdf
+/evidence/trace-*.json
+/evidence/traces.html
+/evidence/demo-local.mp4
+
+# Developer tools and local credentials
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.qcow2
+*.iso
+*.dump
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/

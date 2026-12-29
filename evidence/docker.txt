@@ -1,0 +1,65 @@
+Docker Engine 29.5.2
+Docker Compose version v2.40.3
+/shramii-postgres-1 postgres:17 healthy sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57
+/shramii-mongo-1 mongo:8.0 healthy sha256:409c6c0c62512e19f2b24460e17d5114ed147d555ef4b782d72c902cb816c81c
+                                                       version
+----------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+(1 row)
+
+              run_id              | service_date
+----------------------------------+--------------
+ ab40008f70c6499db19006f5bc4adcc6 | 2026-12-30
+(1 row)
+
+ technician_id |   slot_id   | visit_id
+---------------+-------------+----------
+ T1            | 08:00-10:00 | V02
+ T1            | 10:00-12:00 | V01
+ T1            | 14:00-16:00 | V10
+ T2            | 08:00-10:00 | W03
+ T2            | 10:00-12:00 | W02
+ T2            | 14:00-16:00 | V05
+ T3            | 12:00-14:00 | V09
+(7 rows)
+
+ responses | delivered
+-----------+-----------
+        27 |        27
+(1 row)
+
+MongoDB 8.0.40
+Run ab40008f70c6499db19006f5bc4adcc6
+Event documents 27
+[
+  {
+    visit_id: 'V03',
+    reason: 'Held because customer withdrew availability'
+  },
+  {
+    visit_id: 'V06',
+    reason: 'Urgent appliance safety report'
+  },
+  {
+    visit_id: 'V07',
+    reason: 'No source for total repair cost'
+  },
+  {
+    visit_id: 'V08',
+    reason: 'Customer opted out of calls'
+  }
+]
+{
+  event_id: '1c2c6ec67ff343c79cff2e7ddab9b731',
+  extracted: {
+    intent: 'confirm',
+    language: 'en',
+    problem: 'There is a burning smell from the fridge',
+    landmark: null,
+    slot: null,
+    urgent: true,
+    opt_out: false,
+    needs_clarification: true
+  },
+  decision: 'review'
+}

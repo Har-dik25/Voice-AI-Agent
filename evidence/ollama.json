@@ -1,0 +1,800 @@
+{
+  "singleton": 1,
+  "run_id": "ab40008f70c6499db19006f5bc4adcc6",
+  "service_date": "2026-12-30",
+  "visits": [
+    {
+      "visit_id": "V01",
+      "customer_id": "C01",
+      "appliance": "Refrigerator",
+      "original_tech": "T1",
+      "original_slot": "10:00-12:00",
+      "released_by": null,
+      "status": "confirmed",
+      "reason": "Confirmed with complete details",
+      "revision": 3,
+      "name": "Meera Das",
+      "opt_out": false,
+      "technician_id": "T1",
+      "slot_id": "10:00-12:00",
+      "joined_at": null,
+      "windows": null,
+      "stage": "done",
+      "question": "Thanks. What problem are you facing with the appliance?",
+      "asked": [],
+      "sources": [
+        "PRICE-01"
+      ],
+      "alternative": null,
+      "details": {
+        "intent": "confirm",
+        "language": "hi",
+        "problem": "Fridge is not cooling",
+        "landmark": "Rajiv Chowk",
+        "slot": "10:00-12:00",
+        "urgent": false,
+        "opt_out": false,
+        "needs_clarification": false
+      },
+      "history": [
+        {
+          "event_id": "4be63a41214449bc8161d8533d618b2c",
+          "seq": 1,
+          "kind": "key",
+          "raw": "1",
+          "reply": "Thanks. What problem are you facing with the appliance?",
+          "decision": "held",
+          "reason": "Awaiting details and explicit agreement"
+        },
+        {
+          "event_id": "999310647bda4edb888cb2a4dcc0dc77",
+          "seq": 2,
+          "kind": "text",
+          "raw": "जाँच का शुल्क कितना है?",
+          "reply": "जाँच शुल्क ₹250 है। मरम्मत का खर्च अलग है। उपकरण में क्या समस्या है?",
+          "decision": "held",
+          "reason": "Answered from PRICE-01, waiting for details"
+        },
+        {
+          "event_id": "a790c1d819464364a3e085644b85894f",
+          "seq": 3,
+          "kind": "text",
+          "raw": "फ्रिज ठंडा नहीं कर रहा है। राजीव चौक के पास, सुबह 10 से 12 बजे।",
+          "reply": "आपकी विज़िट 10:00-12:00 के लिए पक्की है।",
+          "decision": "confirmed",
+          "reason": "Confirmed with complete details"
+        }
+      ]
+    },
+    {
+      "visit_id": "V02",
+      "customer_id": "C02",
+      "appliance": "Washer",
+      "original_tech": "T1",
+      "original_slot": "08:00-10:00",
+      "released_by": null,
+      "status": "confirmed",
+      "reason": "Confirmed with complete details",
+      "revision": 3,
+      "name": "Arjun Malik",
+      "opt_out": false,
+      "technician_id": "T1",
+      "slot_id": "08:00-10:00",
+      "joined_at": null,
+      "windows": null,
+      "stage": "done",
+      "question": "Thanks. What problem are you facing with the appliance?",
+      "asked": [],
+      "sources": [],
+      "alternative": null,
+      "details": {
+        "intent": "confirm",
+        "language": "en",
+        "problem": "Samsung washer shows 5C",
+        "landmark": "Karol Bagh",
+        "slot": "08:00-10:00",
+        "urgent": false,
+        "opt_out": false,
+        "needs_clarification": false
+      },
+      "history": [
+        {
+          "event_id": "65061c69c68c4569ab8412fac8d94d10",
+          "seq": 1,
+          "kind": "key",
+          "raw": "7",
+          "reply": "Please press 1, 2 or 3. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+          "decision": "held",
+          "reason": "Invalid key, retry offered"
+        },
+        {
+          "event_id": "624219916fd34d148000b18b944c450e",
+          "seq": 2,
+          "kind": "key",
+          "raw": "1",
+          "reply": "Thanks. What problem are you facing with the appliance?",
+          "decision": "held",
+          "reason": "Awaiting details and explicit agreement"
+        },
+        {
+          "event_id": "7f28314c1aca4674b91e2245a16f5680",
+          "seq": 3,
+          "kind": "text",
+          "raw": "Samsung washer shows 5C, near Karol Bagh, 8 to 10 am",
+          "reply": "Your visit is confirmed for 08:00-10:00.",
+          "decision": "confirmed",
+          "reason": "Confirmed with complete details"
+        }
+      ]
+    },
+    {
+      "visit_id": "V03",
+      "customer_id": "C03",
+      "appliance": "Air conditioner",
+      "original_tech": "T3",
+      "original_slot": "08:00-10:00",
+      "released_by": null,
+      "status": "review",
+      "reason": "Held because customer withdrew availability",
+      "revision": 3,
+      "name": "Aditi Bose",
+      "opt_out": false,
+      "technician_id": "T3",
+      "slot_id": "08:00-10:00",
+      "joined_at": null,
+      "windows": null,
+      "stage": "review",
+      "question": "Would you like to cancel (2) or reschedule (3)?",
+      "asked": [],
+      "sources": [],
+      "alternative": null,
+      "details": {
+        "intent": "unclear",
+        "language": "en",
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "opt_out": false,
+        "needs_clarification": true
+      },
+      "history": [
+        {
+          "event_id": "aad95bf436a8498394294b8f4ed8f06d",
+          "seq": 1,
+          "kind": "key",
+          "raw": "1",
+          "reply": "Thanks. What problem are you facing with the appliance?",
+          "decision": "held",
+          "reason": "Awaiting details and explicit agreement"
+        },
+        {
+          "event_id": "1fd366bf4cce47d88a898cb61a9721b8",
+          "seq": 2,
+          "kind": "text",
+          "raw": "Actually, I will not be home",
+          "reply": "Would you like to cancel (2) or reschedule (3)?",
+          "decision": "held",
+          "reason": "Held because customer withdrew availability"
+        },
+        {
+          "event_id": "b5657979b43c4a06ad2b20d9b7ac9844",
+          "seq": 3,
+          "kind": "timeout",
+          "raw": null,
+          "reply": null,
+          "decision": "review",
+          "reason": "Held because customer withdrew availability"
+        }
+      ]
+    },
+    {
+      "visit_id": "V04",
+      "customer_id": "C04",
+      "appliance": "Microwave",
+      "original_tech": "T2",
+      "original_slot": "10:00-12:00",
+      "released_by": null,
+      "status": "cancelled",
+      "reason": "Customer cancelled, slot released. Offered to W02",
+      "revision": 1,
+      "name": "Nikhil Sahni",
+      "opt_out": false,
+      "technician_id": null,
+      "slot_id": null,
+      "joined_at": null,
+      "windows": null,
+      "stage": "done",
+      "question": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+      "asked": [],
+      "sources": [],
+      "alternative": null,
+      "details": {
+        "intent": "cancel",
+        "language": "en",
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "opt_out": false,
+        "needs_clarification": false
+      },
+      "history": [
+        {
+          "event_id": "7c59cc78378f4f3aadb23b9dd31428b0",
+          "seq": 1,
+          "kind": "key",
+          "raw": "2",
+          "reply": "Your visit is cancelled. Thank you for letting us know.",
+          "decision": "cancelled",
+          "reason": "Customer cancelled, slot released. Offered to W02"
+        }
+      ]
+    },
+    {
+      "visit_id": "V05",
+      "customer_id": "C05",
+      "appliance": "Washer",
+      "original_tech": "T2",
+      "original_slot": "08:00-10:00",
+      "released_by": null,
+      "status": "confirmed",
+      "reason": "Customer accepted a new window. Offered to W03",
+      "revision": 3,
+      "name": "Riya Jain",
+      "opt_out": false,
+      "technician_id": "T2",
+      "slot_id": "14:00-16:00",
+      "joined_at": null,
+      "windows": null,
+      "stage": "done",
+      "question": "10:00-12:00 is full. Would you accept 14:00-16:00?",
+      "asked": [],
+      "sources": [],
+      "alternative": "14:00-16:00",
+      "details": {
+        "intent": "reschedule",
+        "language": "en",
+        "problem": "Washer leaking",
+        "landmark": "Mandi House",
+        "slot": "14:00-16:00",
+        "urgent": false,
+        "opt_out": false,
+        "needs_clarification": false
+      },
+      "history": [
+        {
+          "event_id": "44245398bc6a4b778d3af0829e718538",
+          "seq": 1,
+          "kind": "key",
+          "raw": "3",
+          "reply": "What time would work better for you?",
+          "decision": "held",
+          "reason": "Awaiting details and explicit agreement"
+        },
+        {
+          "event_id": "dc5136a91f06484f90f4c67c2c628c30",
+          "seq": 2,
+          "kind": "text",
+          "raw": "Washer leaking, near Mandi House, 10 to 12",
+          "reply": "10:00-12:00 is full. Would you accept 14:00-16:00?",
+          "decision": "held",
+          "reason": "Requested window full, awaiting acceptance"
+        },
+        {
+          "event_id": "f397a78ced2645dc8209753481c4952f",
+          "seq": 3,
+          "kind": "text",
+          "raw": "yes",
+          "reply": "Your visit is confirmed for 14:00-16:00.",
+          "decision": "confirmed",
+          "reason": "Customer accepted a new window. Offered to W03"
+        }
+      ]
+    },
+    {
+      "visit_id": "V06",
+      "customer_id": "C06",
+      "appliance": "Refrigerator",
+      "original_tech": "T3",
+      "original_slot": "10:00-12:00",
+      "released_by": null,
+      "status": "review",
+      "reason": "Urgent appliance safety report",
+      "revision": 2,
+      "name": "Vikram Roy",
+      "opt_out": false,
+      "technician_id": "T3",
+      "slot_id": "10:00-12:00",
+      "joined_at": null,
+      "windows": null,
+      "stage": "review",
+      "question": "Thanks. What problem are you facing with the appliance?",
+      "asked": [],
+      "sources": [],
+      "alternative": null,
+      "details": {
+        "intent": "confirm",
+        "language": "en",
+        "problem": "There is a burning smell from the fridge",
+        "landmark": null,
+        "slot": null,
+        "urgent": true,
+        "opt_out": false,
+        "needs_clarification": true
+      },
+      "history": [
+        {
+          "event_id": "dd8424b2218a4aada42d75c00673cf94",
+          "seq": 1,
+          "kind": "key",
+          "raw": "1",
+          "reply": "Thanks. What problem are you facing with the appliance?",
+          "decision": "held",
+          "reason": "Awaiting details and explicit agreement"
+        },
+        {
+          "event_id": "1c2c6ec67ff343c79cff2e7ddab9b731",
+          "seq": 2,
+          "kind": "text",
+          "raw": "There is a burning smell from the fridge",
+          "reply": "I’m escalating this for urgent human review.",
+          "decision": "review",
+          "reason": "Urgent appliance safety report"
+        }
+      ]
+    },
+    {
+      "visit_id": "V07",
+      "customer_id": "C07",
+      "appliance": "Air conditioner",
+      "original_tech": "T1",
+      "original_slot": "12:00-14:00",
+      "released_by": null,
+      "status": "review",
+      "reason": "No source for total repair cost",
+      "revision": 2,
+      "name": "Isha Verma",
+      "opt_out": false,
+      "technician_id": "T1",
+      "slot_id": "12:00-14:00",
+      "joined_at": null,
+      "windows": null,
+      "stage": "review",
+      "question": "Thanks. What problem are you facing with the appliance?",
+      "asked": [],
+      "sources": [],
+      "alternative": null,
+      "details": {
+        "intent": "confirm",
+        "language": "en",
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "opt_out": false,
+        "needs_clarification": true
+      },
+      "history": [
+        {
+          "event_id": "57ee5544907d4582a36eb0f6951ed6f5",
+          "seq": 1,
+          "kind": "key",
+          "raw": "1",
+          "reply": "Thanks. What problem are you facing with the appliance?",
+          "decision": "held",
+          "reason": "Awaiting details and explicit agreement"
+        },
+        {
+          "event_id": "0167257f02f4457e88519a8db3ec91d6",
+          "seq": 2,
+          "kind": "text",
+          "raw": "How much will the repair cost?",
+          "reply": "I don’t have the total repair cost. I’ll ask a team member to help.",
+          "decision": "review",
+          "reason": "No source for total repair cost"
+        }
+      ]
+    },
+    {
+      "visit_id": "V08",
+      "customer_id": "C08",
+      "appliance": "Microwave",
+      "original_tech": "T2",
+      "original_slot": "12:00-14:00",
+      "released_by": null,
+      "status": "review",
+      "reason": "Customer opted out of calls",
+      "revision": 1,
+      "name": "Zoya Ali",
+      "opt_out": true,
+      "technician_id": "T2",
+      "slot_id": "12:00-14:00",
+      "joined_at": null,
+      "windows": null,
+      "stage": "review",
+      "question": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+      "asked": [],
+      "sources": [],
+      "alternative": null,
+      "details": {
+        "intent": "unclear",
+        "language": "en",
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "opt_out": true,
+        "needs_clarification": true
+      },
+      "history": [
+        {
+          "event_id": "9d36809ff1ec4a66ad75f659ae0f709e",
+          "seq": 1,
+          "kind": "text",
+          "raw": "Do not call me again",
+          "reply": "We won’t call you again.",
+          "decision": "review",
+          "reason": "Customer opted out of calls"
+        }
+      ]
+    },
+    {
+      "visit_id": "V09",
+      "customer_id": "C09",
+      "appliance": "Washer",
+      "original_tech": "T3",
+      "original_slot": "12:00-14:00",
+      "released_by": null,
+      "status": "confirmed",
+      "reason": "Confirmed with complete details",
+      "revision": 3,
+      "name": "Neel Dutt",
+      "opt_out": false,
+      "technician_id": "T3",
+      "slot_id": "12:00-14:00",
+      "joined_at": null,
+      "windows": null,
+      "stage": "done",
+      "question": "Thanks. What problem are you facing with the appliance?",
+      "asked": [],
+      "sources": [
+        "SAMSUNG-4C"
+      ],
+      "alternative": null,
+      "details": {
+        "intent": "confirm",
+        "language": "en",
+        "problem": "Samsung washing machine shows 4C",
+        "landmark": "Green Park",
+        "slot": "12:00-14:00",
+        "urgent": false,
+        "opt_out": false,
+        "needs_clarification": false
+      },
+      "history": [
+        {
+          "event_id": "45e34bac8b5a4f7680f19d0a1d0c98df",
+          "seq": 1,
+          "kind": "key",
+          "raw": "1",
+          "reply": "Thanks. What problem are you facing with the appliance?",
+          "decision": "held",
+          "reason": "Awaiting details and explicit agreement"
+        },
+        {
+          "event_id": "42d40a8551a24a30af2749c9d8c17aa7",
+          "seq": 2,
+          "kind": "text",
+          "raw": "What does Samsung washer error 4C mean?",
+          "reply": "On Samsung washing machines, 4C or 4E indicates a water supply problem. Thanks. What problem are you facing with the appliance?",
+          "decision": "held",
+          "reason": "Answered from SAMSUNG-4C, waiting for details"
+        },
+        {
+          "event_id": "4e92c7b1adeb4edbbfa3b7227c6a1f39",
+          "seq": 3,
+          "kind": "text",
+          "raw": "Samsung washing machine shows 4C, near Green Park, 12 to 2 pm",
+          "reply": "Your visit is confirmed for 12:00-14:00.",
+          "decision": "confirmed",
+          "reason": "Confirmed with complete details"
+        }
+      ]
+    },
+    {
+      "visit_id": "V10",
+      "customer_id": "C10",
+      "appliance": "Refrigerator",
+      "original_tech": "T1",
+      "original_slot": "14:00-16:00",
+      "released_by": null,
+      "status": "confirmed",
+      "reason": "Confirmed with complete details",
+      "revision": 2,
+      "name": "Tara Mehta",
+      "opt_out": false,
+      "technician_id": "T1",
+      "slot_id": "14:00-16:00",
+      "joined_at": null,
+      "windows": null,
+      "stage": "done",
+      "question": "Thanks. What problem are you facing with the appliance?",
+      "asked": [],
+      "sources": [],
+      "alternative": null,
+      "details": {
+        "intent": "confirm",
+        "language": "hi",
+        "problem": "फ्रिज में पानी टपक रहा है",
+        "landmark": "Karol Bagh",
+        "slot": "14:00-16:00",
+        "urgent": false,
+        "opt_out": false,
+        "needs_clarification": false
+      },
+      "history": [
+        {
+          "event_id": "939243ba0fde46098074081f76452519",
+          "seq": 1,
+          "kind": "key",
+          "raw": "1",
+          "reply": "Thanks. What problem are you facing with the appliance?",
+          "decision": "held",
+          "reason": "Awaiting details and explicit agreement"
+        },
+        {
+          "event_id": "988e3448306c4deaab57b6eb25ee8492",
+          "seq": 2,
+          "kind": "text",
+          "raw": "फ्रिज में पानी टपक रहा है, करोल बाग के पास, दोपहर 2 से 4 बजे।",
+          "reply": "आपकी विज़िट 14:00-16:00 के लिए पक्की है।",
+          "decision": "confirmed",
+          "reason": "Confirmed with complete details"
+        }
+      ]
+    },
+    {
+      "visit_id": "W01",
+      "customer_id": "W01",
+      "appliance": "Microwave",
+      "original_tech": null,
+      "original_slot": null,
+      "released_by": null,
+      "status": "waiting",
+      "reason": "Awaiting an opening",
+      "revision": 0,
+      "name": "Dia Nair",
+      "opt_out": false,
+      "technician_id": null,
+      "slot_id": null,
+      "joined_at": "09:00",
+      "windows": [
+        "12:00-14:00",
+        "14:00-16:00"
+      ],
+      "stage": "menu",
+      "question": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+      "asked": [],
+      "sources": [],
+      "alternative": null,
+      "details": {
+        "intent": "unclear",
+        "language": "en",
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "opt_out": false,
+        "needs_clarification": true
+      },
+      "history": []
+    },
+    {
+      "visit_id": "W02",
+      "customer_id": "W02",
+      "appliance": "Air conditioner",
+      "original_tech": null,
+      "original_slot": null,
+      "released_by": "V04",
+      "status": "confirmed",
+      "reason": "W02 accepted the first compatible opening released by V04",
+      "revision": 2,
+      "name": "Dev Kapoor",
+      "opt_out": false,
+      "technician_id": "T2",
+      "slot_id": "10:00-12:00",
+      "joined_at": "09:05",
+      "windows": [
+        "10:00-12:00",
+        "12:00-14:00"
+      ],
+      "stage": "done",
+      "question": "Thanks. What problem are you facing with the appliance?",
+      "asked": [],
+      "sources": [],
+      "alternative": null,
+      "details": {
+        "intent": "confirm",
+        "language": "en",
+        "problem": "AC is leaking",
+        "landmark": "Rajouri Garden",
+        "slot": "10:00-12:00",
+        "urgent": false,
+        "opt_out": false,
+        "needs_clarification": false
+      },
+      "history": [
+        {
+          "event_id": "aed34b0b7e184d7987cd5c286c65e4de",
+          "seq": 1,
+          "kind": "key",
+          "raw": "1",
+          "reply": "Thanks. What problem are you facing with the appliance?",
+          "decision": "offered",
+          "reason": "Awaiting details and explicit agreement"
+        },
+        {
+          "event_id": "9dd5be9905f54aa7a47753e646f7c311",
+          "seq": 2,
+          "kind": "text",
+          "raw": "AC is leaking, near Rajouri Garden, 10 to 12",
+          "reply": "Your visit is confirmed for 10:00-12:00.",
+          "decision": "confirmed",
+          "reason": "W02 accepted the first compatible opening released by V04"
+        }
+      ]
+    },
+    {
+      "visit_id": "W03",
+      "customer_id": "W03",
+      "appliance": "Refrigerator",
+      "original_tech": null,
+      "original_slot": null,
+      "released_by": "V05",
+      "status": "confirmed",
+      "reason": "W03 accepted the first compatible opening released by V05",
+      "revision": 2,
+      "name": "Pari Sharma",
+      "opt_out": false,
+      "technician_id": "T2",
+      "slot_id": "08:00-10:00",
+      "joined_at": "09:10",
+      "windows": [
+        "08:00-10:00",
+        "10:00-12:00"
+      ],
+      "stage": "done",
+      "question": "Thanks. What problem are you facing with the appliance?",
+      "asked": [],
+      "sources": [],
+      "alternative": null,
+      "details": {
+        "intent": "confirm",
+        "language": "en",
+        "problem": "Fridge is not cooling",
+        "landmark": "Patel Nagar",
+        "slot": "08:00-10:00",
+        "urgent": false,
+        "opt_out": false,
+        "needs_clarification": false
+      },
+      "history": [
+        {
+          "event_id": "3008deaecbac4a8c806ea46d639a055c",
+          "seq": 1,
+          "kind": "key",
+          "raw": "1",
+          "reply": "Thanks. What problem are you facing with the appliance?",
+          "decision": "offered",
+          "reason": "Awaiting details and explicit agreement"
+        },
+        {
+          "event_id": "3abe63dcabb74b8d9e269a4fe0e1067b",
+          "seq": 2,
+          "kind": "text",
+          "raw": "Fridge not cooling, near Patel Nagar, 8 to 10",
+          "reply": "Your visit is confirmed for 08:00-10:00.",
+          "decision": "confirmed",
+          "reason": "W03 accepted the first compatible opening released by V05"
+        }
+      ]
+    },
+    {
+      "visit_id": "W04",
+      "customer_id": "W04",
+      "appliance": "Washer",
+      "original_tech": null,
+      "original_slot": null,
+      "released_by": null,
+      "status": "waiting",
+      "reason": "Awaiting an opening",
+      "revision": 0,
+      "name": "Sahil Lal",
+      "opt_out": false,
+      "technician_id": null,
+      "slot_id": null,
+      "joined_at": "09:20",
+      "windows": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "12:00-14:00",
+        "14:00-16:00"
+      ],
+      "stage": "menu",
+      "question": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+      "asked": [],
+      "sources": [],
+      "alternative": null,
+      "details": {
+        "intent": "unclear",
+        "language": "en",
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "urgent": false,
+        "opt_out": false,
+        "needs_clarification": true
+      },
+      "history": []
+    }
+  ],
+  "technicians": {
+    "T1": "Aman Gill",
+    "T2": "Kavya Rao",
+    "T3": "Kabir Sen"
+  },
+  "windows": [
+    "08:00-10:00",
+    "10:00-12:00",
+    "12:00-14:00",
+    "14:00-16:00"
+  ],
+  "schedule": [
+    {
+      "technician_id": "T1",
+      "slot_id": "08:00-10:00",
+      "visit_id": "V02"
+    },
+    {
+      "technician_id": "T1",
+      "slot_id": "10:00-12:00",
+      "visit_id": "V01"
+    },
+    {
+      "technician_id": "T1",
+      "slot_id": "14:00-16:00",
+      "visit_id": "V10"
+    },
+    {
+      "technician_id": "T2",
+      "slot_id": "08:00-10:00",
+      "visit_id": "W03"
+    },
+    {
+      "technician_id": "T2",
+      "slot_id": "10:00-12:00",
+      "visit_id": "W02"
+    },
+    {
+      "technician_id": "T2",
+      "slot_id": "14:00-16:00",
+      "visit_id": "V05"
+    },
+    {
+      "technician_id": "T3",
+      "slot_id": "12:00-14:00",
+      "visit_id": "V09"
+    }
+  ],
+  "free": [
+    [
+      "T3",
+      "14:00-16:00"
+    ]
+  ],
+  "backend": "postgresql",
+  "mongo": true,
+  "pending": 0,
+  "mode": "ollama"
+}

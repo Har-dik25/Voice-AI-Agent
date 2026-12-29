@@ -1,0 +1,8 @@
+[
+  {"id":"PRICE-01","keywords":["inspection","inspection fee","visit fee","visiting charge","visit charge","जाँच","जांच","विजिट चार्ज","निरीक्षण"],"en":"The inspection fee is ₹250. Repairs are quoted separately.","hi":"जाँच शुल्क ₹250 है। मरम्मत का खर्च अलग है।"},
+  {"id":"FAQ-01","keywords":["reschedule","change the time","change my slot","change my appointment","समय बदल","तारीख बदल"],"en":"Press 3 to request another time. Your existing slot stays on hold until you agree.","hi":"समय बदलने के लिए 3 दबाएँ। जब तक आप सहमत नहीं होते, पुराना समय सुरक्षित रहेगा।"},
+  {"id":"FAQ-02","keywords":["cancel","रद्द"],"en":"Press 2 to cancel the visit and release your slot.","hi":"विज़िट रद्द करने के लिए 2 दबाएँ।"},
+  {"id":"FAQ-03","keywords":["service hours","time windows","working hours","visit hours","काम के घंटे","कौन से समय"],"en":"Visits use two-hour windows from 8 am to 4 pm, subject to availability.","hi":"उपलब्धता के अनुसार सुबह 8 से शाम 4 बजे तक दो घंटे के स्लॉट हैं।"},
+  {"id":"SAMSUNG-4C","keywords":["4c","4e"],"en":"On Samsung washing machines, 4C or 4E indicates a water supply problem.","hi":"सैमसंग वॉशिंग मशीन में 4C या 4E पानी की आपूर्ति की समस्या दिखाता है।"},
+  {"id":"SAMSUNG-5C","keywords":["5c","5e"],"en":"On Samsung washing machines, 5C or 5E indicates a drainage problem.","hi":"सैमसंग वॉशिंग मशीन में 5C या 5E पानी निकासी की समस्या दिखाता है।"}
+]
